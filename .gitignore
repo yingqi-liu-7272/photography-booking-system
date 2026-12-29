@@ -1,0 +1,9 @@
+.idea/
+*.iml
+target/
+*.log
+logs/
+.DS_Store
+Thumbs.db
+.env
+application-local.yml                                                                                                                                                                                                
